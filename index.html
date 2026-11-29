@@ -1,47 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HE Kunquan's Personal Website</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Reenie+Beanie&family=JetBrains+Mono:wght@300&family=Noto+Serif+SC:wght@400;600;700&family=Ma+Shan+Zheng&display=swap"
-        rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>He Kunquan 何坤全</title>
+<link rel="stylesheet" href="/style.css">
 </head>
-
 <body>
-    <div id="canvas-container"></div>
-
-    <header>
-        <nav>
-            <ul class="nav-list">
-                <li class="nav-item active" data-target="home">
-                    <span class="nav-title">01. Home</span>
-                    <span class="nav-subtitle">Welcome</span>
-                </li>
-                <li class="nav-item" data-target="philosophy">
-                    <span class="nav-title">02. Philosophy</span>
-                    <span class="nav-subtitle">Popular philosophy articles</span>
-                </li>
-                <li class="nav-item" data-target="research">
-                    <span class="nav-title">03. Research</span>
-                    <span class="nav-subtitle">My research projects</span>
-                </li>
-                <li class="nav-item" data-target="about">
-                    <span class="nav-title">04. About</span>
-                    <span class="nav-subtitle">About me</span>
-                </li>
-            </ul>
-        </nav>
-        <button id="lang-toggle">中文</button>
-    </header>
-
-    <main id="app"></main>
-
-    <script type="module" src="/src/main.js"></script>
+<div class="wrap">
+<header class="site">
+  <h1 class="name"><a href="/">He Kunquan<span class="name-zh">何坤全</span></a></h1>
+  <nav class="site">
+    <a href="/" aria-current="page">Home</a>
+    <a href="/research.html">Research</a>
+    <a href="/materials.html">Materials</a>
+    <a href="/cv.html">CV</a>
+  </nav>
+</header>
+<main>
+<div class="intro">
+  <div class="photo"><div class="placeholder">photo</div></div>
+  <div class="bio">
+    <p>I am a [position] at [institution].</p>
+    <p>My research focuses on medieval philosophy, especially theories of relation, Boethius, the Trinitarian debates, and Meister Eckhart.</p>
+    <ul class="links">
+      <li><a href="mailto:[email]">Email</a></li>
+      <li><a href="/cv.html">CV</a></li>
+    </ul>
+  </div>
+</div>
+</main>
+<footer class="site">© He Kunquan 何坤全</footer>
+</div>
 </body>
-
 </html>
